@@ -13,7 +13,7 @@ const productsData: Product[] = [
     name: "Espresso Clássico",
     price: 9.90,
     description: "Café intenso e encorpado, perfeito para começar o dia com energia.",
-    image: "https://picsum.photos/id/1080/600/400",
+    image: "https://images.pexels.com/photos/4862100/pexels-photo-4862100.jpeg",
     category: "Hot Coffees",
     ingredients: "Café 100% arábica"
   },
@@ -22,7 +22,7 @@ const productsData: Product[] = [
     name: "Cappuccino Cremoso",
     price: 14.90,
     description: "Espresso com leite vaporizado e espuma aveludada de leite.",
-    image: "https://picsum.photos/id/201/600/400",
+    image: "https://images.pexels.com/photos/18163776/pexels-photo-18163776.jpeg",
     category: "Hot Coffees",
     ingredients: "Café, leite integral, espuma"
   },
@@ -31,7 +31,7 @@ const productsData: Product[] = [
     name: "Croissant de Manteiga",
     price: 8.50,
     description: "Folhado crocante recheado com manteiga francesa de alta qualidade.",
-    image: "https://picsum.photos/id/292/600/400",
+    image: "https://images.pexels.com/photos/30575308/pexels-photo-30575308.jpeg",
     category: "Pastries"
   },
   {
@@ -39,7 +39,7 @@ const productsData: Product[] = [
     name: "Iced Latte Baunilha",
     price: 16.90,
     description: "Café gelado com leite e um toque suave de baunilha madagascar.",
-    image: "https://picsum.photos/id/870/600/400",
+    image: "https://images.pexels.com/photos/15023134/pexels-photo-15023134.jpeg",
     category: "Cold Drinks",
     ingredients: "Café, leite, xarope de baunilha"
   },
@@ -48,7 +48,7 @@ const productsData: Product[] = [
     name: "Flat White",
     price: 13.50,
     description: "Espresso com leite vaporizado em textura aveludada.",
-    image: "https://picsum.photos/id/106/600/400",
+    image: "https://images.pexels.com/photos/31570984/pexels-photo-31570984.jpeg",
     category: "Hot Coffees"
   },
   {
@@ -56,7 +56,7 @@ const productsData: Product[] = [
     name: "Muffin de Blueberry",
     price: 7.90,
     description: "Muffin fofinho com pedaços generosos de blueberry fresca.",
-    image: "https://picsum.photos/id/431/600/400",
+    image: "https://images.pexels.com/photos/30803569/pexels-photo-30803569.jpeg",
     category: "Pastries"
   },
   {
@@ -64,7 +64,7 @@ const productsData: Product[] = [
     name: "Matcha Latte",
     price: 15.90,
     description: "Chá verde matcha premium com leite cremoso.",
-    image: "https://picsum.photos/id/870/600/400",
+    image: "https://images.pexels.com/photos/32695045/pexels-photo-32695045.jpeg",
     category: "Cold Drinks"
   },
   {
@@ -72,7 +72,7 @@ const productsData: Product[] = [
     name: "Cookie de Chocolate",
     price: 6.90,
     description: "Cookie gigante com gotas de chocolate belga derretendo.",
-    image: "https://picsum.photos/id/1083/600/400",
+    image: "https://images.pexels.com/photos/17741889/pexels-photo-17741889.jpeg",
     category: "Snacks"
   }
 ];
@@ -81,7 +81,7 @@ function App() {
   const [products] = useState<Product[]>(productsData);
   const [filteredProducts, setFilteredProducts] = useState<Product[]>(productsData);
   const [searchTerm, setSearchTerm] = useState('');
-  const [selectedCategory, setSelectedCategory] = useState('Todos');
+  const [selectedCategory] = useState('Todos');
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
   const [isModalOpen, setIsModalOpen] = useState(false);
 
