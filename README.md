@@ -59,6 +59,9 @@ npm run dev
 - *Modal com detalhes do produto*
 - *Finalizar pedido (simulado)*
 
+## OU
+Clique no link e-shop-aroma-cafe.vercel.app para acessar via domínio online da vercel :)
+
 ## Design & Experiência
 
 - *Paleta de cores quentes e relaxantes (tons de bege, verde-esmeralda e marrom café)*
