@@ -60,7 +60,7 @@ npm run dev
 - *Finalizar pedido (simulado)*
 
 ## OU
-Clique no link e-shop-aroma-cafe.vercel.app para acessar via domínio online da vercel :)
+Clique no link [![Deploy with Vercel](https://vercel.com/button)](https://e-shop-aroma-cafe.vercel.app) para acessar via domínio online da vercel :)
 
 ## Design & Experiência
 
