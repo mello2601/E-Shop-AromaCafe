@@ -9,7 +9,6 @@ yarn-debug.log*
 yarn-error.log*
 *.tsbuildinfo
 vite.config.*.timestamp-*
-# Editor / OS files
 .DS_Store
 Thumbs.db
 .vscode/
